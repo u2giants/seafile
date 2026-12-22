@@ -4,6 +4,8 @@ The complete document index is [`docs/INDEX.md`](docs/INDEX.md), generated from 
 
 This file is the router: it routes, it does not contain. Reference detail lives in [`docs/agents-reference.md`](docs/agents-reference.md) (repository file map, modification inventory, task-to-file map, env table). Incidents live in [`docs/incidents.md`](docs/incidents.md), quirks in [`docs/idiosyncrasies.md`](docs/idiosyncrasies.md), pending work in [`docs/pending-work.md`](docs/pending-work.md), identifiers and containers in [`docs/identifiers.md`](docs/identifiers.md). New entries go to those files, never back here.
 
+**Ask staff only in a shared group chat (owner rule, 2026-12-22).** An AI never messages a staff member privately. It asks in the Teams group with that person, Albert and Albert's Claude, named `<Name>+Claude+Albert`. This grants no permission to send. [Full rule](https://github.com/popcre/shared-db/blob/main/docs/business-rules/company-operations-and-systems-of-record.md#ops-10-ai-asks-staff-only-in-a-shared-group-chat).
+
 ## Project summary
 
 This repo operates POP Creations' Seafile Pro deployment at `seafile.designflow.app`: NYC Synology NAS design folders are uploaded by `seaf-cli` containers, stored in Linode Object Storage, and accessed by POP Creations staff through Seafile web/desktop clients. The important moving parts are the VPS Docker stack, the NAS sync containers, the `nas-settings` admin panel, Microsoft Entra SSO, and repo-driven CI images; the outcome that matters is reliable, auditable NAS-to-Seafile sync with safe admin controls.
